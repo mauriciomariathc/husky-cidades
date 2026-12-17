@@ -1,8 +1,10 @@
 // Devolve a cidade aproximada de quem visita, pelo IP, com a geolocalização do próprio Cloudflare.
 // Nada é guardado. Só responde a páginas da Husky.
 const PERMITIDOS = [
+  /^https:\/\/([a-z0-9-]+\.)*huskytecnologia\.com\.br$/, // site
   /^https:\/\/([a-z0-9-]+\.)*gohusky\.net$/,
   /^https:\/\/([a-z0-9-]+\.)*[a-z0-9-]*husky[a-z0-9-]*\.([a-z0-9-]+\.)?(pages|workers)\.dev$/,
+  /^https:\/\/([a-z0-9-]+\.)*mauricio-16d\.workers\.dev$/, // prévias na conta da Husky no Cloudflare
   /^http:\/\/localhost(:\d+)?$/,
 ];
 
